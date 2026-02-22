@@ -1,0 +1,10 @@
+package Factory.notifications;
+
+public class EmailNotification implements Notification {
+
+    @Override
+    public void sendNotification(String message) {
+        System.out.println("Sending notification via email: " + message);
+    }
+}
+
